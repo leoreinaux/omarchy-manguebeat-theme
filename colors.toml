@@ -1,0 +1,38 @@
+mode = "dark"
+
+# Neon: laranja
+accent = "#ff6a1f"
+# Mangue: verde-musgo
+selection = "#3f4a22"
+# Cidade: cinza-metálico
+muted = "#7c7f80"
+
+# Lama
+background = "#1a130d"
+dark_background = "#130e09"
+darker_background = "#0c0906"
+lighter_background = "#33261a"
+
+# Branco das estampas e do chapéu de palha
+foreground = "#f3e9d6"
+dark_foreground = "#9c8b74"
+light_foreground = "#d9cbb2"
+bright_foreground = "#fffaf0"
+
+# Festa: maracatu, frevo, chita, bandeiras (magenta e ciano vêm do neon)
+red = "#ee3b33"
+yellow = "#f7b916"
+orange = "#ff6a1f"
+green = "#3fae4f"
+cyan = "#14c8d4"
+blue = "#4a7bf7"
+magenta = "#f0398f"
+brown = "#a8702f"
+
+# Neon: psicodelia dos anos 90
+bright_red = "#ff6a5c"
+bright_yellow = "#ffe03d"
+bright_green = "#b4f034"
+bright_cyan = "#3df5ff"
+bright_blue = "#7fa4ff"
+bright_magenta = "#ff6fc0"
