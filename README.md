@@ -1,5 +1,7 @@
 # Manguebeat · Omarchy 4
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/manguebeat)
+
 A dark theme for Omarchy inspired by Manguebeat, the 1990s movement from Recife, Pernambuco: river-mud browns, carnival colors and rave neon.
 
 [![Manguebeat on the Omarchy desktop](preview.png)](preview.png)
